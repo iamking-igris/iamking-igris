@@ -1,170 +1,201 @@
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:050505,50:071a12,100:39ff88&text=KING&fontColor=ffffff&fontSize=70&fontAlignY=38&desc=Software%20Developer%20%7C%20AI%20%7C%20Automation&descAlignY=62&descSize=18&animation=fadeIn" width="100%"/><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=2800&pause=900&color=39FF88&center=true&vCenter=true&width=750&lines=Building+software+that+solves+real+problems.;Engineering+APIs%2C+automation+%26+AI+systems.;Turning+ideas+into+working+products.;Founder+%40+IGRIS+TECH." /><br/><br/>
+<div align="center">
 
-<a href="https://github.com/iamking419">
-<img src="https://img.shields.io/badge/GitHub-050505?style=for-the-badge&logo=github&logoColor=39FF88" />
-</a><a href="https://iamking-419.vercel.app">
-<img src="https://img.shields.io/badge/Portfolio-050505?style=for-the-badge&logo=vercel&logoColor=39FF88" />
-</a><br/><br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:050505,50:071a12,100:39ff88&text=KING&fontColor=ffffff&fontSize=75&fontAlignY=35&desc=Software%20Engineer%20%C2%B7%20AI%20%26%20Automation%20%C2%B7%20Founder%20%40%20IGRIS%20TECH&descAlignY=55&descSize=17&animation=fadeIn" width="100%"/>
 
-<img src="https://komarev.com/ghpvc/?username=iamking419&style=for-the-badge&color=39FF88&label=PROFILE+VIEWS" /></div>---
+<br/>
 
-"whoami"
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=39FF88&center=true&vCenter=true&width=760&lines=Building+software+that+solves+real+problems.;Engineering+APIs%2C+automation+%26+AI+systems.;Turning+ideas+into+working+products.;Founder+%40+IGRIS+TECH." />
 
+<br/><br/>
+
+<a href="https://github.com/iamking419"><img src="https://img.shields.io/badge/GitHub-050505?style=for-the-badge&logo=github&logoColor=39FF88" /></a>
+<a href="https://iamking-419.vercel.app"><img src="https://img.shields.io/badge/Portfolio-050505?style=for-the-badge&logo=vercel&logoColor=39FF88" /></a>
+<a href="mailto:michaelkm555@gmail.com"><img src="https://img.shields.io/badge/Email-050505?style=for-the-badge&logo=gmail&logoColor=39FF88" /></a>
+<a href="https://t.me/igristech"><img src="https://img.shields.io/badge/Telegram-050505?style=for-the-badge&logo=telegram&logoColor=39FF88" /></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=iamking419&style=for-the-badge&color=39FF88&label=PROFILE+VIEWS" />
+
+</div>
+
+<br/>
+
+## `whoami`
+
+```python
 class King:
+    role      = "Software Engineer"
+    location  = "Nigeria"
+    building  = "IGRIS TECH"
 
-    role = "Software Developer"
-    location = "Nigeria"
-
-    interests = [
+    focus = [
         "Artificial Intelligence",
         "Backend Engineering",
         "Automation",
-        "APIs",
-        "Web Development",
-        "Developer Tools"
+        "APIs & Distributed Systems",
+        "Product-grade Web Apps",
     ]
 
-    building = "IGRIS TECH"
-
     philosophy = "Build. Break. Learn. Rebuild better."
+```
 
-I build software, APIs, automation systems and AI-powered applications.
+I take ideas from **concept → architecture → code → deployment** and turn them into products people actually use — full-stack, backend-heavy, with AI woven in where it earns its place.
 
-I'm especially interested in taking an idea from concept → architecture → code → deployment and turning it into something people can actually use.
+<br/>
 
----
-
-⚡ What I Build
+## ⚡ What I Build
 
 <table>
 <tr>
-<td width="50%">🧠 AI
+<td width="50%" valign="top">
 
-Intelligent applications and AI-powered systems.
-
-</td>
-<td width="50%">⚙️ Automation
-
-Automated workflows and systems that eliminate repetitive work.
+**🧠 AI Systems**
+Intelligent interfaces, file/data processing pipelines, and AI-assisted tooling built into real products — not demos.
 
 </td>
-</tr><tr>
-<td width="50%">🔌 APIs
+<td width="50%" valign="top">
 
-Backend services, integrations and developer-focused APIs.
-
-</td>
-<td width="50%">🌐 Web Apps
-
-Modern, responsive and functional web experiences.
-
-</td>
-</tr><tr>
-<td width="50%">🛠️ Developer Tools
-
-Utilities and systems designed to make development easier.
-
-</td>
-<td width="50%">🚀 Products
-
-Real-world software built from ideas into working products.
+**⚙️ Automation**
+Workflow and messaging automation that removes repetitive human work from a business process.
 
 </td>
 </tr>
-</table>---
+<tr>
+<td width="50%" valign="top">
 
-🛠️ Tech Arsenal
+**🔌 APIs & Backend**
+Python/FastAPI services designed for reliability first — clean contracts, proper error handling, real deployment.
 
-Languages
+</td>
+<td width="50%" valign="top">
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,javascript,html,css,sql,bash" />
-</p>Backend
+**🌐 Web Applications**
+React + TypeScript front ends with a dark, premium visual language — built to convert, not just render.
 
-<p>
-<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs" />
-</p>Databases
+</td>
+</tr>
+</table>
 
-<p>
-<img src="https://skillicons.dev/icons?i=sqlite,postgresql,redis" />
-</p>Tools & Infrastructure
+<br/>
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,vercel,render" />
-</p>---
-
-🚀 Featured Projects
+## 🛠️ Tech Arsenal
 
 <table>
-<tr><td width="50%">🤖 IGRIS AI
+<tr>
+<td valign="top" width="20%"><b>Languages</b></td>
+<td><img src="https://skillicons.dev/icons?i=python,javascript,typescript,html,css,bash" /></td>
+</tr>
+<tr>
+<td valign="top"><b>Backend</b></td>
+<td><img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs" /></td>
+</tr>
+<tr>
+<td valign="top"><b>Frontend</b></td>
+<td><img src="https://skillicons.dev/icons?i=react,vite,tailwind" /></td>
+</tr>
+<tr>
+<td valign="top"><b>Databases</b></td>
+<td><img src="https://skillicons.dev/icons?i=sqlite,postgresql,redis" /></td>
+</tr>
+<tr>
+<td valign="top"><b>Infra & Tools</b></td>
+<td><img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,vercel,render" /></td>
+</tr>
+</table>
 
-An AI-focused application within the IGRIS ecosystem.
+<br/>
 
-Focus:
-"AI" • "Software" • "Intelligent Interfaces"
+## 🚀 Featured Projects
 
-</td><td width="50%">📁 IGRIS File Intelligence API
+<table>
+<tr>
+<td width="50%" valign="top">
 
-A backend API focused on intelligent file processing and analysis.
+### 🤖 IGRIS AI
+Full-stack AI file-intelligence product — React frontend on a FastAPI backend that parses, understands, and surfaces insight from uploaded files.
 
-Focus:
-"Python" • "APIs" • "Backend Engineering"
+`React` `FastAPI` `AI/ML`
 
-</td></tr><tr><td width="50%">🎨 Modeals Decor
+</td>
+<td width="50%" valign="top">
 
-A modern web experience built for a real-world business.
+### 📁 IGRIS File Intelligence API
+Standalone backend API for intelligent file processing and analysis — built for other systems to plug into.
 
-Focus:
-"HTML" • "CSS" • "Web Development"
+`Python` `FastAPI` `APIs`
 
-</td><td width="50%">📊 GitHub Intelligence
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
+### 🛍️ VELORA
+Luxury fashion e-commerce demo built to showcase agency-grade design and engineering to prospective clients.
+
+`React` `TypeScript` `Tailwind`
+
+</td>
+<td width="50%" valign="top">
+
+### 📊 GitHub Intelligence
 A developer-focused system for analyzing and presenting GitHub activity and data.
 
-Focus:
-"APIs" • "Automation" • "Developer Tools"
+`APIs` `Automation` `DevTools`
 
-</td></tr>
-</table>---
+</td>
+</tr>
+</table>
 
-🏢 IGRIS TECH
+<br/>
 
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&height=100&color=0:050505,100:071a12&text=IGRIS%20TECH&fontColor=39FF88&fontSize=38&animation=fadeIn" width="80%"/>"DOMINATE THE FUTURE. NOW."
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&height=110&color=0:050505,100:071a12&text=IGRIS%20TECH&fontColor=39FF88&fontSize=40&animation=fadeIn" width="85%"/>
 
-</div>IGRIS TECH is the ecosystem I'm building around software, AI, automation and intelligent systems.
+<i>"Dominate the future. Now."</i>
+</div>
 
+**IGRIS TECH** is the software agency and ecosystem I'm building — custom web apps, backend systems, APIs, and AI solutions for clients, with the design and creative production handled end-to-end.
+
+```
 IGRIS TECH
-│
-├── 🤖 AI
+├── 🤖 AI & Intelligent Systems
 ├── ⚙️ Automation
-├── 🌐 Software
-├── 🔌 APIs
-├── 🧠 Intelligent Systems
-└── 🚀 Future Products
+├── 🌐 Web Applications
+├── 🔌 APIs & Backend
+└── 🚀 Client Products
+```
 
-The mission is simple:
+<br/>
 
-«Build technology that turns ideas into reality.»
+## 🎯 Currently
 
----
+- 🔭 Building out the IGRIS TECH product ecosystem
+- 🧠 Going deeper into AI-integrated backend systems
+- ⚙️ Shipping automation tooling for real clients
+- 📚 Learning by building — always
 
-🎯 Current Mission
+<br/>
 
-- Build better software
-- Go deeper into backend engineering
-- Explore AI systems
-- Ship real products
-- Learn by building
-- Keep improving
+## 📈 GitHub Activity
 
----
+<div align="center">
 
-📈 GitHub Activity
+<img src="https://github-readme-stats.vercel.app/api?username=iamking419&show_icons=true&hide_border=true&bg_color=050505&title_color=39FF88&icon_color=39FF88&text_color=ffffff&rank_icon=github" height="180"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamking419&layout=compact&hide_border=true&bg_color=050505&title_color=39FF88&text_color=ffffff" height="180"/>
 
-<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=iamking419&show_icons=true&hide_border=true&bg_color=050505&title_color=39FF88&icon_color=39FF88&text_color=ffffff&rank_icon=github" height="180"/><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamking419&layout=compact&hide_border=true&bg_color=050505&title_color=39FF88&text_color=ffffff" height="180"/><br/><br/>
+<br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=iamking419&hide_border=true&background=050505&ring=39FF88&fire=39FF88&currStreakLabel=39FF88&sideLabels=ffffff&dates=888888" width="70%"/></div>---
+<img src="https://streak-stats.demolab.com?user=iamking419&hide_border=true&background=050505&ring=39FF88&fire=39FF88&currStreakLabel=39FF88&sideLabels=ffffff&dates=888888" width="70%"/>
 
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:39ff88,50:071a12,100:050505" width="100%"/>"BUILD. BREAK. LEARN. REBUILD BETTER."
+</div>
+
+<br/>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=150&section=footer&color=0:39ff88,50:071a12,100:050505" width="100%"/>
+
+**"BUILD. BREAK. LEARN. REBUILD BETTER."**
 
 </div>
