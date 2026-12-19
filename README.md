@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://michaelanyanwu.name.ng/room"><img src="./assets/king-at-night.svg" width="100%" alt="Michael Anyanwu, aka King — full-stack developer. Little King coding under the Lagos night sky. Visit his room." /></a>
+  <a href="https://michaelanyanwu.name.ng/room"><img src="./assets/king-at-night.svg" width="100%" alt="Michael Anyanwu, aka King — full-stack developer. Little King in his blue hoodie, waving beside Pixel in his room. Visit his room." /></a>
 </p>
 
 <p align="center">
